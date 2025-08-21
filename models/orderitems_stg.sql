@@ -1,3 +1,7 @@
+{{ config(
+    tags=['order_items','order_details']
+) }}
+
 SELECT
     OrderItemID,
     OrderID,

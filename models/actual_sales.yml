@@ -1,0 +1,11 @@
+models:
+- name: actual_sales
+  description: This model calculates the total actual sales for each store by summing
+    the product of quantity and unit price from order items, grouped by store ID.
+    It provides insights into the sales performance of each store.
+  columns:
+  - name: storeid
+    description: The unique identifier for each store.
+  - name: actualsales
+    description: The total sales amount for each store, calculated by summing the
+      product of quantity and unit price for all order items.

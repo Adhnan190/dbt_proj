@@ -9,6 +9,9 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   dbt_practice:
+    +persist_docs:
+      relation: true     # Persist model descriptions to the table/view itself
+      columns: true      # Persist column descriptions as column comments
     customer_stg:
       schema: L2_PROCESSING
     orders_stg:
@@ -30,4 +33,3 @@ models:
     missing_sales_targets:
       schema: L3_CONSUMPTION
       materialized: view
-

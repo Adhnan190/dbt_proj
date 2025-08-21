@@ -1,3 +1,8 @@
+{{ config(
+    
+    tags=['orders_fact']
+) }}
+
 SELECT
     O.OrderID,
     O.OrderDate,

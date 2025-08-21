@@ -1,0 +1,26 @@
+models:
+- name: orders_fact
+  description: This model aggregates order data to provide insights into order counts
+    and revenue. It joins order and order item data to calculate total revenue and
+    count distinct orders, grouped by various order attributes.
+  columns:
+  - name: orderid
+    description: A unique identifier for each order.
+  - name: orderdate
+    description: The date when the order was placed.
+  - name: customerid
+    description: A unique identifier for the customer who placed the order.
+  - name: employeeid
+    description: A unique identifier for the employee who handled the order.
+  - name: storeid
+    description: A unique identifier for the store where the order was placed.
+  - name: statuscd
+    description: A code representing the status of the order.
+  - name: statusdesc
+    description: A description of the order's status.
+  - name: ordercount
+    description: The total number of distinct orders.
+  - name: revenue
+    description: The total revenue generated from the order items.
+  - name: updated_at
+    description: The timestamp when the order record was last updated.
