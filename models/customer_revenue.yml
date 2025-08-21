@@ -1,0 +1,13 @@
+models:
+- name: customer_revenue
+  description: This model aggregates order count and revenue for each customer, providing
+    a summary of customer activity and financial contribution.
+  columns:
+  - name: customer_id
+    description: A unique identifier for each customer.
+  - name: customer_name
+    description: The name of the customer.
+  - name: ordercount
+    description: The total number of orders placed by the customer.
+  - name: revenue
+    description: The total revenue generated from the customer's orders.

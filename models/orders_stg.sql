@@ -1,3 +1,7 @@
+{{ config(
+    tags=['status', 'order_status', 'order_stg']
+) }}
+
 select
     ORDERID,
 	ORDERDATE,

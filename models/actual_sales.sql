@@ -1,3 +1,7 @@
+{{ config(
+    materialized='table',
+    tags=['sales', 'store_performance', 'fact']
+) }}
 
 select o.storeid,
 sum(oi.quantity*oi.unitprice) as actualsales

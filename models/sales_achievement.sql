@@ -1,3 +1,9 @@
+{{ config(
+    materialized='table',
+    tags=['achievements', 'store_performance']
+) }}
+
+
 with actuals as (
     select
         cast(storeid as number) as storeid,

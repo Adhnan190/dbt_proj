@@ -1,3 +1,7 @@
+{{ config(
+    tags=['Revenue']
+) }}
+
 SELECT
     OS.CustomerID,
     C.CUSTOMER_NAME,

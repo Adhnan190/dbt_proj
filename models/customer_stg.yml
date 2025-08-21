@@ -1,0 +1,29 @@
+models:
+- name: customer_stg
+  description: This model serves as a staging layer for customer data, consolidating
+    and preparing customer information from the landing table for further analysis.
+    It includes customer contact details and a concatenated full name for easier reference.
+  columns:
+  - name: customerid
+    description: A unique identifier for each customer.
+  - name: firstname
+    description: The first name of the customer.
+  - name: lastname
+    description: The last name of the customer.
+  - name: email
+    description: The email address of the customer.
+  - name: phone
+    description: The phone number of the customer.
+  - name: address
+    description: The street address of the customer.
+  - name: city
+    description: The city where the customer resides.
+  - name: state
+    description: The state where the customer resides.
+  - name: zipcode
+    description: The postal code for the customer's address.
+  - name: updated_at
+    description: The timestamp indicating when the customer record was last updated.
+  - name: customer_name
+    description: The full name of the customer, created by concatenating the first
+      and last names.

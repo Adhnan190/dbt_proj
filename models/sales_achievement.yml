@@ -1,0 +1,15 @@
+models:
+- name: sales_achievement
+  description: This model calculates the percentage of sales target achieved by each
+    store. It combines actual sales data with sales targets to provide insights into
+    store performance.
+  columns:
+  - name: storeid
+    description: A unique identifier for each store.
+  - name: actualsales
+    description: The actual sales amount achieved by the store.
+  - name: salestarget
+    description: The sales target set for the store.
+  - name: percentage_achieved
+    description: The percentage of the sales target that has been achieved by the
+      store, calculated as (actual sales / sales target) * 100.
