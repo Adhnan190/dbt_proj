@@ -1,0 +1,23 @@
+# Ignore Python virtual environments
+dbt_venv/
+venv/
+.env/
+
+# Ignore DBT artifacts
+target/
+dbt_packages/
+logs/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/

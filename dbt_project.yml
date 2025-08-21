@@ -1,0 +1,33 @@
+name: dbt_practice
+version: '1.0.0'
+config-version: 2
+profile: dbt_practice
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+models:
+  dbt_practice:
+    customer_stg:
+      schema: L2_PROCESSING
+    orders_stg:
+      schema: L2_PROCESSING
+    orderitems_stg:
+      schema: L2_PROCESSING
+    customer_revenue:
+      schema: L3_CONSUMPTION
+      materialized: table
+    orders_fact:
+      schema: L2_PROCESSING
+      materialized: table
+    actual_sales:
+      schema: L2_PROCESSING
+      materialized: table
+    sales_achievement:
+      schema: L3_CONSUMPTION
+      materialized: table
+    missing_sales_targets:
+      schema: L3_CONSUMPTION
+      materialized: view
+
